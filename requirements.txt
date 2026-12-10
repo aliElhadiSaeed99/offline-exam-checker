@@ -1,0 +1,16 @@
+# Python libraries used by the notebooks
+pandas
+numpy
+scikit-learn
+matplotlib
+requests
+openpyxl
+pymupdf
+pillow
+# optional (Notebook 3, USE_EMBEDDINGS = True):
+# sentence-transformers
+
+# Programs installed separately (not pip):
+#   pandoc  - https://pandoc.org        (Notebook 1, Word -> text)
+#   Ollama  - https://ollama.com        (Notebooks 1b, 2, 5: runs the language models locally)
+#   models:  ollama pull qwen2.5:7b-instruct ; ollama pull qwen3.5:4b ; ollama pull qwen2.5:3b-instruct
